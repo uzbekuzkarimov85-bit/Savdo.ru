@@ -1,0 +1,103 @@
+/* 1. Umumiy nollashtirish */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 2. Menyu */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background: #2c3e50;
+    color: white;
+    position: relative;
+    z-index: 1000;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* 3. Hero - hamma narsani ustma-ust (column) taxlaydi */
+.hero {
+    min-height: calc(100vh - 70px);
+    background: #7f7f7f;
+    display: flex;
+    flex-direction: column; /* ELEMENTLARNI USTMA-UST QILADI */
+    align-items: center;    /* O'RTADAN TEKISLAYDI */
+    padding-top: 60px;
+    color: white;
+    text-align: center;
+}
+
+/* 4. Reklamalar konteyneri (Ikkita ramka yonma-yon) */
+.row-container {
+    display: flex;
+    flex-direction: row;
+    gap: 60px;              /* Ramkalar orasidagi masofa */
+    margin-bottom: 70px;    /* TUGMA BILAN ORADAGI MASOFA */
+    flex-wrap: wrap;        /* Ekran kichrayganda ustma-ust tushishi uchun */
+    justify-content: center;
+}
+
+/* 5. Ramka dizayni */
+.main-frame {
+    max-width: 450px;
+    padding: 50px 40px;
+    border: 3px solid white;
+    outline: 8px solid #e74c3c;
+    outline-offset: 15px;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+}
+
+.main-frame h1 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.main-frame p {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+/* 6. Telegram tugmasi dizayni */
+.button-area {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.tg-button {
+    display: inline-block;
+    padding: 18px 45px;
+    background-color: #0088cc;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 20px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    transition: 0.3s ease;
+}
+
+.tg-button:hover {
+    background-color: #006699;
+    transform: translateY(-5px); /* Bosganda biroz tepaga chiqadi */
+    box-shadow: 0 6px 25px rgba(0,0,0,0.4);
+}
